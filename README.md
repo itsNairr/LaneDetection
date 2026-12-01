@@ -1,4 +1,4 @@
-# Lane Detection for GM SAE AutoDrive Challenge II (Year 4)
+# Lane Detection
 
 The GM SAE AutoDrive Challenge II is a four-year autonomous vehicle competition run by General Motors (GM) and SAE International. Ten North American university teams modify a Chevrolet Bolt EUV to drive urban courses at SAE Level 4 (full automation inside a defined area). Annual track competitions take place at Mcity, a vehicle test facility at the University of Michigan in Ann Arbor, Michigan.
 
