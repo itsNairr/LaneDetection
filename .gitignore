@@ -1,0 +1,8 @@
+harienv/*
+datasets/*
+runs/*
+*.mp4
+*.avi
+*.json
+labels/
+images/
